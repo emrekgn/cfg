@@ -9,11 +9,11 @@
     "sessionUrl": false
   },
   "permissions": {
-    "defaultMode": "auto",
     "deny": [
-	"Bash(git reset --hard *)",
-	"Read(./.env)"
-    ]
+      "Bash(git reset --hard *)",
+      "Read(./.env)"
+    ],
+    "defaultMode": "auto"
   },
   "statusLine": {
     "type": "command",
@@ -25,7 +25,8 @@
     "code-review@claude-plugins-official": true,
     "skill-creator@claude-plugins-official": true,
     "code-simplifier@claude-plugins-official": true,
-    "mattpocock-skills@claude-plugins-official": true
+    "mattpocock-skills@claude-plugins-official": true,
+    "logo-design@logo-design-skill": true
   },
   "extraKnownMarketplaces": {
     "caveman": {
@@ -51,6 +52,12 @@
         "source": "github",
         "repo": "emrekgn/tailored-resume-skill"
       }
+    },
+    "logo-design-skill": {
+      "source": {
+        "source": "github",
+        "repo": "kaankiziltug/logo-design-skill"
+      }
     }
   },
   "effortLevel": "xhigh",
@@ -67,5 +74,6 @@
   "autoUpdatesChannel": "stable",
   "tui": "fullscreen",
   "theme": "dark",
-  "autoContinueAtUsageLimit": false
+  "autoContinueAtUsageLimit": false,
+  "prefersReducedMotion": true
 }

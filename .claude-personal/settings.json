@@ -9,11 +9,11 @@
     "sessionUrl": false
   },
   "permissions": {
-    "defaultMode": "auto",
     "deny": [
-	    "Bash(git reset --hard *)",
-	    "Read(./.env)"
-    ]
+      "Bash(git reset --hard *)",
+      "Read(./.env)"
+    ],
+    "defaultMode": "auto"
   },
   "statusLine": {
     "type": "command",
@@ -26,7 +26,8 @@
     "skill-creator@anthropic-plugin-directory": true,
     "code-simplifier@anthropic-plugin-directory": true,
     "mattpocock-skills@claude-plugins-official": true,
-    "caveman@anthropic-plugin-directory": true
+    "caveman@anthropic-plugin-directory": true,
+    "logo-design@logo-design-skill": true
   },
   "extraKnownMarketplaces": {
     "ponytail": {
@@ -35,6 +36,12 @@
         "repo": "DietrichGebert/ponytail"
       },
       "autoUpdate": true
+    },
+    "logo-design-skill": {
+      "source": {
+        "source": "github",
+        "repo": "kaankiziltug/logo-design-skill"
+      }
     }
   },
   "effortLevel": "medium",
@@ -43,7 +50,7 @@
       "effortLevel": "high"
     },
     "claude-opus-5-5": {
-      "effortLevel": "xhigh",
+      "effortLevel": "medium",
       "autoCompactWindow": 200000
     }
   },
@@ -51,7 +58,7 @@
   "awaySummaryEnabled": false,
   "autoUpdatesChannel": "stable",
   "tui": "fullscreen",
+  "prefersReducedMotion": true,
   "theme": "dark",
   "autoContinueAtUsageLimit": false
 }
-
