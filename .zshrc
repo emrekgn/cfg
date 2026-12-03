@@ -11,6 +11,7 @@ export ZSH="$HOME/.oh-my-zsh"
 ZSH_THEME="agnoster"
 # To hide user context from theme prompts
 export DEFAULT_USER="r2d2"
+export VIRTUAL_ENV_DISABLE_PROMPT=1  # venv activate leaves PS1 alone; agnoster shows the venv itself
 
 # Uncomment the following line to use case-sensitive completion.
 # CASE_SENSITIVE="true"
@@ -87,28 +88,16 @@ fi
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
 
-export PATH=$PATH:/usr/local/go/bin
-export PATH="$PATH:/home/r2d2/.local/bin"
 eval "$(uv generate-shell-completion zsh)"
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 
-. "$HOME/.cargo/env"
-
-export PATH=/home/r2d2/bin:$PATH
-export PATH=/home/r2d2/go/bin:$PATH
-
 alias myclaude='CLAUDE_CONFIG_DIR=~/.claude-personal claude'
 alias avasurevpn='openvpn --config /home/r2d2/.vpn/avasurevpn.ovpn'
 
-# Added by Antigravity CLI installer
-export PATH="/home/r2d2/.local/bin:$PATH"
-export PATH="/home/r2d2/.local/share/JetBrains/Toolbox/scripts:$PATH"
-
 export NVIM_APPNAME="lazyvim"
-export PATH="$HOME/Android/Sdk/platform-tools:$PATH"
 eval "$(zoxide init --cmd cd zsh)"
 
 # config alias for dotfiles bare repo. see https://www.atlassian.com/git/tutorials/dotfiles
