@@ -11,6 +11,12 @@
   "permissions": {
     "deny": [
       "Bash(git reset --hard *)",
+      "Bash(git push --force*)",
+      "Bash(terraform apply*)",
+      "Bash(terraform destroy*)",
+      "Bash(kubectl delete *)",
+      "Bash(oci * delete*)",
+      "Bash(agy*)",
       "Read(./.env)"
     ],
     "defaultMode": "auto"

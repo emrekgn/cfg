@@ -12,6 +12,8 @@ ZSH_THEME="agnoster"
 # To hide user context from theme prompts
 export DEFAULT_USER="r2d2"
 export VIRTUAL_ENV_DISABLE_PROMPT=1  # venv activate leaves PS1 alone; agnoster shows the venv itself
+# Default envs for OCI
+export OCI_CLI_PROFILE=emre OCI_CLI_AUTH=security_token
 
 # Uncomment the following line to use case-sensitive completion.
 # CASE_SENSITIVE="true"
