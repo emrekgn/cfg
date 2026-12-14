@@ -1,6 +1,10 @@
 [user]
 	email = emre.akkaya@avasure.com
 	name = emre.akkaya
+[includeIf "gitdir:~/git/avasure/"]
+    path = ~/.gitconfig-avasure
+[includeIf "gitdir:~/git/personal/"]
+    path = ~/.gitconfig-personal
 [column]
 	ui = auto
 [branch]
