@@ -33,7 +33,8 @@
     "code-simplifier@anthropic-plugin-directory": true,
     "mattpocock-skills@claude-plugins-official": true,
     "caveman@anthropic-plugin-directory": true,
-    "logo-design@logo-design-skill": true
+    "logo-design@logo-design-skill": true,
+    "marketing-skills@marketingskills": true
   },
   "extraKnownMarketplaces": {
     "ponytail": {
@@ -48,6 +49,12 @@
         "source": "github",
         "repo": "kaankiziltug/logo-design-skill"
       }
+    },
+    "marketingskills": {
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      }
     }
   },
   "effortLevel": "medium",
@@ -56,7 +63,7 @@
       "effortLevel": "high"
     },
     "claude-opus-5-5": {
-      "effortLevel": "medium",
+      "effortLevel": "xhigh",
       "autoCompactWindow": 200000
     }
   },
