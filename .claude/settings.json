@@ -81,5 +81,6 @@
   "tui": "fullscreen",
   "prefersReducedMotion": true,
   "theme": "dark",
-  "autoContinueAtUsageLimit": false
+  "autoContinueAtUsageLimit": false,
+  "idleCompaction": false
 }
