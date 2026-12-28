@@ -13,4 +13,5 @@ path=(
   ~/.cargo/bin                           # replaces `. ~/.cargo/env` (all it does is add this)
   $path
   /usr/local/go/bin
+  ~/.opencode/bin
 )
